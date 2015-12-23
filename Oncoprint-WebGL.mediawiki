@@ -48,4 +48,5 @@ Pipeline of WebGL:
     D. draw arrays with webgl functions: gl.TRIANGLES, gl.LINES, gl.POINTS
 
 (6). Mouse Functions
+
 (7). Button Functions in webglAPItest repositary  https://github.com/leedonghn4/webglAPItest
