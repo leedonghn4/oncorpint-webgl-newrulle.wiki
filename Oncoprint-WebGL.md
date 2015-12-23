@@ -10,7 +10,7 @@ Basic webGL libraries needs to include in the API:
 Pipeline of WebGL:
 
 1. initialization process 
-(1).  (1). initialize environment: background color, enable or disable some parameters like depth test
-(1).  (2). initialize data and buffer 
-(1).  (3). initialize shader program
+1. initialize environment: background color, enable or disable some parameters like depth test
+1. initialize data and buffer 
+1. initialize shader program
 2. 
