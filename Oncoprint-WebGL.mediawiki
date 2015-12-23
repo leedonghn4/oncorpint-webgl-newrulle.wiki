@@ -35,3 +35,4 @@ Pipeline of WebGL:
      a.there are 3 different kinds of projection methods: projective, orthogonal and frustum 
      b.for each projection method there are two clipping plan: near plan and far plan
     B.modelview matrix: 
+      a.position of the eye point   b. position of the reference point  c. direction of the up vector
