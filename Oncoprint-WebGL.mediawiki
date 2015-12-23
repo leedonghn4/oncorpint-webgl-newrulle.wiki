@@ -22,6 +22,8 @@ Pipeline of WebGL:
      B. get Shader
         a. get vertex shader  b. get fragment(pixel) shader
      C. create shader program
+     D. Bind parameters to shader program
+        a. vertex position   b. vertex color  c. other uniform parameters
 2. draw process
 
 (1).
