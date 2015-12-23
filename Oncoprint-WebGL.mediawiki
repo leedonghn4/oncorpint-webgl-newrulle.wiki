@@ -22,8 +22,13 @@ Pipeline of WebGL:
      B. get Shader
         a. get vertex shader  b. get fragment(pixel) shader
      C. create shader program
-     D. Bind parameters to shader program
-        a. vertex position   b. vertex color  c. other uniform parameters
+     D. set parameters name to shader program
+        a. set vertex position name  b. set vertex color name c. set other uniform parameters(such as matrixes)
 2. draw process
+   
+(1).setup viewport  
 
-(1).
+(2).clear buffers, such as color buffer, depth buffer
+
+(3).make projection matrix and modelview matrix
+    A. make projection matrix, there are 3 different kinds of projection methods: projective, orthogonal and frustum
