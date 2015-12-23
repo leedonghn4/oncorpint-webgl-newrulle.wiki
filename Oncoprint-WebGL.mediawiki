@@ -27,7 +27,9 @@ Pipeline of WebGL:
         a. get vertex shader  b. get fragment(pixel) shader
      C. create shader program
      D. set parameters name to shader program
-        a. set vertex position name  b. set vertex color name c. set other uniform parameters(such as matrixes)
+        a. set vertex position name  
+        b. set vertex color name 
+        c. set other uniform parameters(such as matrixes)
 2. draw process
 
 (1).setup viewport  
