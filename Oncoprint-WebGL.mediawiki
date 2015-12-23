@@ -25,10 +25,12 @@ Pipeline of WebGL:
      D. set parameters name to shader program
         a. set vertex position name  b. set vertex color name c. set other uniform parameters(such as matrixes)
 2. draw process
-   
 (1).setup viewport  
 
 (2).clear buffers, such as color buffer, depth buffer
 
 (3).make projection matrix and modelview matrix
-    A. make projection matrix, there are 3 different kinds of projection methods: projective, orthogonal and frustum
+    A.projection matrix
+     a.there are 3 different kinds of projection methods: projective, orthogonal and frustum 
+     b.for each projection method there are two clipping plan: near plan and far plan
+    B.modelview matrix: 
