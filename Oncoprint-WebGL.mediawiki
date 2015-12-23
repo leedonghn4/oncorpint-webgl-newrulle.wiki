@@ -36,3 +36,13 @@ Pipeline of WebGL:
      b.for each projection method there are two clipping plan: near plan and far plan
     B.modelview matrix: 
       a.position of the eye point   b. position of the reference point  c. direction of the up vector
+(4). use shader program
+
+(5). draw shapes
+    A. bind vertex buffer  
+    B. bind color buffer
+    C. set matrix uniforms
+    D. draw arrays with webgl functions: gl.TRIANGLES, gl.LINES, gl.POINTS
+
+(6). Mouse Functions
+(7). Button Functions in webglAPItest repositary  https://github.com/leedonghn4/webglAPItest
