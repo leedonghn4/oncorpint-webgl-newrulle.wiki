@@ -13,10 +13,15 @@ Pipeline of WebGL:
 
 (1). initialize environment: background color, enable or disable some parameters like depth test
 (2). initialize data and buffer 
-     a. initialize vertices data buffer for different shapes
-     b. initialize color data buffer for different shapes
+     A. initialize vertices data buffer for different shapes
+        a. create buffer   b. bind buffer  c. bind data to buffer
+     B. initialize color data buffer for different shapes
+        a. create buffer   b. bind buffer  c. bind data to buffer
 (3). initialize shader program
-
+     A. create shader program
+     B. get Shader
+        a. get vertex shader  b. get fragment(pixel) shader
+     C. create shader program
 2. draw process
 
 (1).
