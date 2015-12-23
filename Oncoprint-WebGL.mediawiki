@@ -8,6 +8,7 @@ Basic webGL libraries needs to include in the API:
 Initialization before WebGL
 
 1. initialize canvas 
+
 2. initialize gl content and parameters such as viewport width and height
 
 Pipeline of WebGL:
@@ -30,12 +31,12 @@ Pipeline of WebGL:
 2. draw process
 
 (1).setup viewport  
-
+    this viewport is not the same as the size of the canvas. It is on the canvas. 
 (2).clear buffers, such as color buffer, depth buffer
 
 (3).make projection matrix and modelview matrix
     A.projection matrix
-     a.there are 3 different kinds of projection methods: projective, orthogonal and frustum 
+     a.there are 3 different kinds of projection methods: projective, orthogonal and frustum. In our code, we use orthogonal. The reason is that this kind of projection method will not change the size of shape no matter where the view position is. 
      b.for each projection method there are two clipping plan: near plan and far plan
     B.modelview matrix: 
       a.position of the eye point   b. position of the reference point  c. direction of the up vector
@@ -48,5 +49,7 @@ Pipeline of WebGL:
     D. draw arrays with webgl functions: gl.TRIANGLES, gl.LINES, gl.POINTS
 
 (6). Mouse Functions
-
+     
+    In my code, I use unprojection function, because I believe this function is more accurate. The x and y coordinates are gotten from matrix transformation, so it would be more precisely to calculate from unprojection method. And also in my code, I use orthogonal projection. This kind of project would not change the size of the object no matter where is the view position. Maybe We can directly use mouse position on 2D screen to equate to position coordinates in the viewport if our mouse function is not that accurate sensitive. 
+ 
 (7). Button Functions in webglAPItest repositary  https://github.com/leedonghn4/webglAPItest
