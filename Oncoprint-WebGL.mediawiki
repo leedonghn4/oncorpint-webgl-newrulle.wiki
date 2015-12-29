@@ -84,20 +84,20 @@ For each shapes, it include vertex data and color data which are use to create v
 3. parameters for drawing
 
        var bascisparameters = {
-		  colNum:1,
-		  squarecolNum:40,
-		  rowNum:shape_list_list.length,
-    		  marginX: cell_padding,
-		  marginY: 0.0,
-		  recWidth: 10.0,
-		  recHeight: 20.0,
-	          squareHeigth: 7.0,
-	          marginRecSquare: 6.0,
-		  depth: 0.01,
-		  mouseshiftX: 10,
-		  mouseshiftY: 310,
-		  scalepercentage: 0.185, //scale percentage
-		  incresortstatus: true,
-		  showmutation: false,
-		  zoomValue: 1.0
-            };
+                  colNum:1, // track number of rectangles
+                  squarecolNum:40,  // sample number of square in my fake data
+                  rowNum:shape_list_list.length, // sample number of rectangles
+    		  marginX: cell_padding, // margin space between rectangle on x axis 
+                  marginY: 0.0, // margin space between rectangle on y axis 
+                  recWidth: 10.0, //width of rectangle
+                  recHeight: 20.0, //height of rectangle 
+                  squareHeigth: 7.0, // edge length of square 
+                  marginRecSquare: 6.0, // height difference between bottom Edges of rectangle and square
+                  depth: 0.01, // z value of coordinates
+                  mouseshiftX: 10, // canvas position on X coordinate
+                  mouseshiftY: 310, // canvas position on Y coordinate
+                  scalepercentage: 0.185, //scale percentage
+                  incresortstatus: true, // sort order
+                  showmutation: false, // mutation show hide control
+                  zoomValue: 1.0 // zoom in out value
+               };
