@@ -101,3 +101,14 @@ For each shapes, it include vertex data and color data which are use to create v
                   showmutation: false, // mutation show hide control
                   zoomValue: 1.0 // zoom in out value
                };
+
+optimize code 
+
+1. 
+
+ In apitest.js, it need to make a copy of datas and without impact the origin datas for latter use: 
+ (1). When mouse move out rectangles every shapes recover to their origin status in mouse function 
+ 
+   this.origindatas = jQuery.extend(true, {}, datas); //make copy of the data without change the original data    jQuery.extend() function is very slow need change a faster method
+  This function can be optimized to speed up rendering process. 
+  
