@@ -80,3 +80,24 @@ For each shapes, it include vertex data and color data which are use to create v
 2. vertex data
 
     vertex data are position coordinates for every shapes including x,y,z coordinates. Generally, we call z coordinate the depth coordinate because it will decide with shape is in from of other shapes.
+
+3. parameters for drawing
+
+       var bascisparameters = {
+		  colNum:1,
+		  squarecolNum:40,
+		  rowNum:shape_list_list.length,
+    		  marginX: cell_padding,
+		  marginY: 0.0,
+		  recWidth: 10.0,
+		  recHeight: 20.0,
+	          squareHeigth: 7.0,
+	          marginRecSquare: 6.0,
+		  depth: 0.01,
+		  mouseshiftX: 10,
+		  mouseshiftY: 310,
+		  scalepercentage: 0.185, //scale percentage
+		  incresortstatus: true,
+		  showmutation: false,
+		  zoomValue: 1.0
+            };
