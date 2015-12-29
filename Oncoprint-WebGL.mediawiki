@@ -102,7 +102,45 @@ For each shapes, it include vertex data and color data which are use to create v
                   zoomValue: 1.0 // zoom in out value
                };
 
-optimize code 
+
+Element shapes drawing
+
+1. each triangle 
+   3 vertice position values on x,y,z coordinates; 3 vertice color values with R,G,B,A(alpha value to control transparency)
+
+2. each rectangle
+   one rectangle actually is formed by two triangles
+
+3. each line segment
+   2 vertice position values on x,y,z coordinates; 2 vertice color values with R,G,B,A(alpha value to control transparency); 2 indexes value define the order to draw line segment
+
+4. each ellipse
+   each ellipse is composed by 10 triangles(in my code).  The following code is how to make ellipse
+        //make ellipse data
+        var halflongaxis = bascisparameters.recHeight * 0.3; // this is the half long axis for a ellipse
+        var halfshortaxis = bascisparameters.recWidth * 0.5; // this is the half short axis for a ellipse
+        //make ellipse with points
+        var ellipsePoints = [];
+        for(var t = 0; t < 360; t += 36)
+        {
+          var y = halflongaxis*Math.sin(t/57.295779);   // calculate each point y coordinate
+          var x = halfshortaxis*Math.cos(t/57.295779);  // calculate each point x coordinate
+          var z = bascisparameters.depth + 0.000001;   // z coordinate is constant
+          ellipsePoints.push(x,y,z);
+        } 
+       //make 10 triangles formed an ellipse
+       for(var n = 0; n < 10; n++)
+       {
+        ellipsevertices.push(centerX, centerY, bascisparameters.depth + 0.000001);
+        ellipsevertices.push(centerX + ellipsePoints[n*3],centerY + ellipsePoints[n*3+1],ellipsePoints[n*3+2]);
+        ellipsevertices.push(centerX + ellipsePoints[((n+1)%10)*3], centerY + ellipsePoints[((n+1)%10)*3+1], ellipsePoints[((n+1)%10)*3+2]);
+        ellipsecolors.push(1.0, 0.0, 0.0, 1.0);
+        ellipsecolors.push(1.0, 0.0, 0.0, 1.0); 
+        ellipsecolors.push(1.0, 0.0, 0.0, 1.0);
+       }
+all shape drawing code can be find in  https://github.com/leedonghn4/webglAPItest
+
+Optimize code 
 
 1. In apitest.js, it needs to make a copy of datas and without impacted by origin datas when origin datas value change for latter use:  (1). When mouse move out rectangles every shapes recover to their origin status in mouse functions 
  
