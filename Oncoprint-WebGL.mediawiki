@@ -104,9 +104,8 @@ For each shapes, it include vertex data and color data which are use to create v
 
 optimize code 
 
-1. In apitest.js, it needs to make a copy of datas and without impacted by origin datas when origin datas value change for latter use: 
- (1). When mouse move out rectangles every shapes recover to their origin status in mouse function 
+1. In apitest.js, it needs to make a copy of datas and without impacted by origin datas when origin datas value change for latter use:  (1). When mouse move out rectangles every shapes recover to their origin status in mouse functions 
  
-   this.origindatas = jQuery.extend(true, {}, datas); //make copy of the data without change the original data    jQuery.extend() function is very slow need change a faster method
+ line 537 this.origindatas = jQuery.extend(true, {}, datas); //make copy of the data without change the original data   jQuery.extend() function is very slow need change a faster method
   This function can be optimized to speed up rendering process. 
   
